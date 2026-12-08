@@ -10,7 +10,9 @@
 ## Radiological Society of North America
 
 *Temporal Trends in Cardiac Imaging Referrals for Chronic Coronary Syndrome in the United States from 2016 to 2025* ([oral presentation]{.content-visible when-profile="english"}[presentazione orale]{.content-visible when-profile="italian"}).
-Presenting author: **G. Bisaccia**. [RSNA 2026 Annual Meeting, Chicago, USA (December 2026)]{.content-visible when-profile="english"} [RSNA 2026 Annual Meeting, Chicago, Stati Uniti (Dicembre 2026)]{.content-visible when-profile="italian"}
+Presenting author: **G. Bisaccia**. [RSNA 2026 Annual Meeting, Chicago, USA (December 2026)]{.content-visible when-profile="english"} [RSNA 2026 Annual Meeting, Chicago, Stati Uniti (Dicembre 2026)]{.content-visible when-profile="italian"}\
+[Media coverage: *RSNA Daily Bulletin*, "[Cardiac CT, MRI Utilization Remains Suboptimal in U.S.](https://dailybulletin.rsna.org/2026/thu/thu17)" (3 Dec 2026); *AuntMinnie*, "[RSNA: CT and cardiac MRI gain ground in heart disease imaging](https://www.auntminnie.com/clinical-news/ct/article/16580138/rsna-ct-and-cardiac-mri-gain-ground-in-heart-disease-imaging)" (4 Dec 2026).]{.content-visible when-profile="english"}
+[Copertura mediatica: *RSNA Daily Bulletin*, "[Cardiac CT, MRI Utilization Remains Suboptimal in U.S.](https://dailybulletin.rsna.org/2026/thu/thu17)" (3 dicembre 2026); *AuntMinnie*, "[RSNA: CT and cardiac MRI gain ground in heart disease imaging](https://www.auntminnie.com/clinical-news/ct/article/16580138/rsna-ct-and-cardiac-mri-gain-ground-in-heart-disease-imaging)" (4 dicembre 2026).]{.content-visible when-profile="italian"}
 
 ## European Society of Cardiology
 
