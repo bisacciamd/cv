@@ -1,10 +1,16 @@
 ::: {.content-visible when-profile="english"}
 # Experience
 
+## *Rigshospitalet, Copenhagen University Hospital, Copenhagen, Denmark*
+
+### Fellow in Interventional Cardiology (accepted) \hfill from Sept 2028
+  - 12-month fellowship in coronary intervention, Department of Cardiology
+
 ## *G. d’Annunzio University of Chieti and Pescara, Chieti, Italy*
 
 ### Resident in Cardiovascular Medicine \hfill Nov 2024-present
   - Attending the local 4-year Residency Program, including rotations in specialized cardiology clinics, advanced echocardiography, intensive and acute cardiac care
+  - Interventional cardiology rotation (cath lab) since Nov 2026, after a year of informal cath lab training
 
 ### Research Fellow in Cardiovascular Medicine \hfill May 2024-Oct 2024
   - Supervised clinical research with focus on clinical applications of cardiovascular magnetic resonance imaging (CMR), with coordination of postgraduate and undergraduate students
@@ -26,9 +32,15 @@
 ::: {.content-visible when-profile="italian"}
 # Esperienza
 
+## *Rigshospitalet, Copenhagen University Hospital, Copenaghen, Danimarca*
+
+### Fellow in cardiologia interventistica (accettato) \hfill da Set 2028
+  - Fellowship di 12 mesi in interventistica coronarica, Dipartimento di Cardiologia
+
 ## *Università G. d’Annunzio di Chieti e Pescara, Chieti, Italia* 
 
 ### Corso di Specializzazione in Malattie dell'Apparato Cardiovascolare (SSD MED/11) \hfill Nov 2024-presente
+  - Rotazione in emodinamica da Nov 2026, dopo un anno di formazione informale in sala
 
 ### Assegnista di Ricerca in Malattie dell'Apparato Cardiovascolare (SSD MED/11) \hfill Mag-Ott 2024
   - Linee di ricerca: risonanza magnetica cardiaca (cardio-RM) da stress, cardiomiopatie ischemiche e nonischemiche
